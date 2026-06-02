@@ -1,4 +1,4 @@
-package com.toy_project.goal_planner.domain.goal;
+package com.toy_project.goal_planner.domain.goal.dto;
 
 import jakarta.validation.constraints.NotBlank;
 

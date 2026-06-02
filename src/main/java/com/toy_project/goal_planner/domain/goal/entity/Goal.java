@@ -1,4 +1,4 @@
-package com.toy_project.goal_planner.domain.goal;
+package com.toy_project.goal_planner.domain.goal.entity;
 
 import com.toy_project.goal_planner.domain.milestone.Milestone;
 import com.toy_project.goal_planner.domain.record.ProgressRecord;

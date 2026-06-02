@@ -1,6 +1,6 @@
 package com.toy_project.goal_planner.domain.milestone;
 
-import com.toy_project.goal_planner.domain.goal.Goal;
+import com.toy_project.goal_planner.domain.goal.entity.Goal;
 import com.toy_project.goal_planner.global.entity.BaseEntity;
 import jakarta.persistence.*;
 import lombok.*;
