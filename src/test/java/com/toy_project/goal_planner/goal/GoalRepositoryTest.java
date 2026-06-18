@@ -4,10 +4,10 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
-import com.toy_project.goal_planner.domain.goal.Goal;
-import com.toy_project.goal_planner.domain.goal.GoalRepository;
-import com.toy_project.goal_planner.domain.user.User;
-import com.toy_project.goal_planner.domain.user.UserRepository;
+import com.toy_project.goal_planner.domain.goal.entity.Goal;
+import com.toy_project.goal_planner.domain.goal.repository.GoalRepository;
+import com.toy_project.goal_planner.domain.user.entity.User;
+import com.toy_project.goal_planner.domain.user.repository.UserRepository;
 
 import jakarta.transaction.Transactional;
 

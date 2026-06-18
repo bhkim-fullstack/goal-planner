@@ -1,5 +1,6 @@
-package com.toy_project.goal_planner.domain.user;
+package com.toy_project.goal_planner.domain.user.repository;
 
+import com.toy_project.goal_planner.domain.user.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 

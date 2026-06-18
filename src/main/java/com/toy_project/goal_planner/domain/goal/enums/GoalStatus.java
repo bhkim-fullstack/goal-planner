@@ -1,4 +1,4 @@
-package com.toy_project.goal_planner.domain.goal;
+package com.toy_project.goal_planner.domain.goal.enums;
 
 public enum GoalStatus {
     NOT_STARTED,  // 시작 전
